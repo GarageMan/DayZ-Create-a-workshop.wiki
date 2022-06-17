@@ -73,7 +73,7 @@ To a) convert the PNG files into EPP files, and b) to create and publish your ow
 
 ![image](https://user-images.githubusercontent.com/1233021/174247249-19444f8b-08de-47ba-86e2-ededf13fb7c8.png)
 
-## Convert the PNG to EDDS-files
+### Convert the PNG to EDDS-files
 
 1. Double click on the first PNG-file to check if it is ok (and a PNG file!!!)
 
