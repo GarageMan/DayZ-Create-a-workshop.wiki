@@ -175,7 +175,7 @@ Open the “Free_Loading_Slideshow.pbo”
 
 3. Open the new file “config.cpp” and copy/paste all line from the original “config.cpp”.
 
-4. Exchange all entries “Free_Loading_Slideshow” with the name of your directory (in my case: My_Loading_Screenshow”
+4. Exchange all entries “Free_Loading_Slideshow” with the name of your directory (in my case: My_Loading_Screenshow”)
 
 ![image](https://user-images.githubusercontent.com/1233021/174254982-570c5e5f-8e3e-4de9-980b-d488e0004c5f.png)
 
