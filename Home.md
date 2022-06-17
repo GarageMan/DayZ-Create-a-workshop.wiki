@@ -1,9 +1,12 @@
 # Modify the Steam workshop “Free_Loading_Slideshow” to create your own slide show for your server
 Follow these steps to create an individual loading screen slide show, based on the Steam workshop “Free_Loading_Slideshow”, designed by R0Lu ([2797818889](https://steamcommunity.com/sharedfiles/filedetails/?id=2797818889)).
+
 ## Preparations
+
 ### Setting up your local working folder
 Create a new folder on your local PC drive like “My DayZ working directory” and two subfolders: “My public key” and “my_loading_slideshow”.
 In that folder you will put your public key (the creation of that will be described later) and a content folder for your workshop (including the “wallpapers” as PNG and EPP files, etc.). The public key will only be needed by servers running your workshop. Due to this should only be you (in that case of a loading screen workshop) you will not publish that key, too.
+
 ![image](https://user-images.githubusercontent.com/1233021/174242515-715a29dd-2892-4726-b112-036c77f26bae.png)
 
 Create a folder that will hold your private key (to be used for any of your workshops)
