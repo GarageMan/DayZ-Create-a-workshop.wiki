@@ -93,9 +93,7 @@ To a) convert the PNG files into EPP files, and b) to create and publish your ow
 
 ![image](https://user-images.githubusercontent.com/1233021/174247801-929a8bd6-6c2d-41bc-a919-d85324a51ca8.png)
 
-***
-
-## Subscribe and load the workshop “Free_Loading_Screenshow”
+### Subscribe and load the workshop “Free_Loading_Screenshow”
 
 1. Subscribe to the workshow “Free_Loading_Screenshow”.
 
@@ -127,7 +125,7 @@ To a) convert the PNG files into EPP files, and b) to create and publish your ow
 
 8. Install the PBO Manager.
 
-#2 Setup your workshop
+## Setup your workshop
 
 Open the “Free_Loading_Slideshow.pbo”
 
