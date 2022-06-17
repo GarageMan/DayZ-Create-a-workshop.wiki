@@ -57,15 +57,13 @@ To a) convert the PNG files into EPP files, and b) to create and publish your ow
 
 ![image](https://user-images.githubusercontent.com/1233021/174243222-57662ec9-f8b2-4aed-a921-5a07add3ed08.png)
 
-4. Click on “Workbench” in the menu ribbon:
+4. Click on “Workbench” in the menu ribbon and select Options:
 
 ![image](https://user-images.githubusercontent.com/1233021/174247061-0c626a4f-db01-43a0-a675-c8e8ace70b15.png)
 
-4.1 and select the folder you just created
+4.1 Click on the three little dots and select the folder you just created
 
 ![image](https://user-images.githubusercontent.com/1233021/174247135-f1be9aee-11ab-4bf2-8d62-daa8813e033c.png)
-
-![image](https://user-images.githubusercontent.com/1233021/174247148-1763745a-a548-4afe-b164-caf6b1c90674.png)
 
 ![image](https://user-images.githubusercontent.com/1233021/174247170-c5b302f7-83b6-48ee-bc43-62be1fadf3cd.png)
 
