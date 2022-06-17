@@ -61,7 +61,7 @@ To a) convert the PNG files into EPP files, and b) to create and publish your ow
 
 ![image](https://user-images.githubusercontent.com/1233021/174247061-0c626a4f-db01-43a0-a675-c8e8ace70b15.png)
 
-4.1 Click on the three little dots and select the folder you just created
+4.1 To set the source data directory just click on the three little dots and select the folder you just created.
 
 ![image](https://user-images.githubusercontent.com/1233021/174247135-f1be9aee-11ab-4bf2-8d62-daa8813e033c.png)
 
