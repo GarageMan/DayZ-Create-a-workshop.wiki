@@ -15,7 +15,7 @@ Create a folder that will hold your private key (to be used for any of your work
 
 Within the folder “My_loading_screenshow”, create the following structure:
 
-![image](https://user-images.githubusercontent.com/1233021/174242622-674ec8dd-ea31-4992-890f-28947982423d.png)
+![image](https://user-images.githubusercontent.com/1233021/174355110-df4886dc-a8b3-450c-a40b-6c97b994e9a1.png)
 
 Create another folder, which will become the folder to be published (in my example: @DC_LSSS – DoveCote Loding Screen Slide Show):
 
