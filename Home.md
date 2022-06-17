@@ -145,13 +145,15 @@ Open the “Free_Loading_Slideshow.pbo”
 
 4. Exchange “Free_loading_Slideshow” with your mod name (same as above in the cpp file).
 
-5. Exchange the folder name \\data\\  with \\images\\ 
+5. Exchange the folder name \\data  with \\images (or whatever you named that folder) 
 
 6. Exchange the edds-filenames with the ones you created earlier: Loading_01.edds => loadingscreen_namals_01.edds
 
 7. Delete the lines you do not need
 
-![image](https://user-images.githubusercontent.com/1233021/174248401-9fe771aa-3db7-49de-969a-788efccb9920.png)
+8. And, yes, you can exchange the name of the Array with something nice like "MyLoadingScreenArray" :-)
+
+![image](https://user-images.githubusercontent.com/1233021/174342047-4c9fbe7d-ac96-4366-9e61-e8cafd7fd407.png)
 
 ![image](https://user-images.githubusercontent.com/1233021/174248421-98b6e7d1-3d9f-40ac-a21d-33dd2bec7386.png)
 
