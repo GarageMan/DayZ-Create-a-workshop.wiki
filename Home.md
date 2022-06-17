@@ -89,7 +89,7 @@ To a) convert the PNG files into EPP files, and b) to create and publish your ow
 
 3. Exit the Workbench.
 
-4. You will find the edds-files and edds.meta files (the meta files can be deleted) in your working directory:
+4. You will find the edds- and edds.meta-files (the meta files can be deleted) in your working directory:
 
 ![image](https://user-images.githubusercontent.com/1233021/174247801-929a8bd6-6c2d-41bc-a919-d85324a51ca8.png)
 
