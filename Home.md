@@ -1,4 +1,4 @@
-# Modify “Free_Loading_Slideshow” to create your own slide show-workshop for your server
+# Modify the Steam workshop “Free_Loading_Slideshow” to create your own slide show for your server
 Follow these steps to create an individual loading screen slide show, based on the Steam workshop “Free_Loading_Slideshow”, designed by R0Lu ([2797818889](https://steamcommunity.com/sharedfiles/filedetails/?id=2797818889)).
 ## Preparations
 ### Setting up your local working folder
