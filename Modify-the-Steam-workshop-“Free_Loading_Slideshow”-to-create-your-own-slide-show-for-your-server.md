@@ -115,19 +115,17 @@ To a) convert the PNG files into EPP files, and b) to create and publish your ow
 
 ![image](https://user-images.githubusercontent.com/1233021/174248050-e457d58b-d3b7-450f-95fd-2e48eafb03c2.png)
 
-6. Within the folder “Addons” you will find a pbo-file, (and R0Lu’s public key):
-
-![image](https://user-images.githubusercontent.com/1233021/174248079-6f5d48f8-1764-4322-9a37-3400aa45f3ae.png)
-
-7. Download a pbo-manager, like the "PBO Manager x.1.4 beta" (my trusted site: https://native-network.net/downloads/file/6-pbo-manager-v1-4-beta/)
+6. Next, you must open a pbo-file.  Download a pbo-manager to open the pbo file, like the "PBO Manager x.1.4 beta" (my trusted site: https://native-network.net/downloads/file/6-pbo-manager-v1-4-beta/)
 
 ![image](https://user-images.githubusercontent.com/1233021/174248130-1fb12c4f-873a-4e84-a71f-a2ec9ef4b161.png)
 
-8. Install the PBO Manager.
+7. Install the PBO Manager.
 
 ## Setup your workshop
 
-Open the “Free_Loading_Slideshow.pbo”
+Open the “Free_Loading_Slideshow.pbo” 
+
+![image](https://user-images.githubusercontent.com/1233021/174248079-6f5d48f8-1764-4322-9a37-3400aa45f3ae.png)
 
 ![image](https://user-images.githubusercontent.com/1233021/174248244-c872b558-7a50-4dbc-8508-151aff3b5153.png)
 
@@ -136,6 +134,8 @@ Open the “Free_Loading_Slideshow.pbo”
 ### loadingscreen.c
 
 1. Open the file “loadingscreen.c” file (I am using [Notepad++](https://notepad-plus-plus.org/downloads/))
+
+![image](https://user-images.githubusercontent.com/1233021/174356689-373a9abf-60b8-4f4c-a1ff-bd1b1581a131.png)
 
 ![image](https://user-images.githubusercontent.com/1233021/174248291-ba8c89e0-0808-41f0-a43b-211c949229f3.png)
 
@@ -171,7 +171,7 @@ Open the “Free_Loading_Slideshow.pbo”
 
 ![image](https://user-images.githubusercontent.com/1233021/174254863-eb6e436b-acbd-4586-931a-484b16e87e58.png)
 
-2. Create a new file “config.cpp” (C++) in your working directory, and copy/paste these lines into that new file.
+2. Create a new file “config.cpp” (C++) in your working directory.
 
 ![image](https://user-images.githubusercontent.com/1233021/174254905-d72118da-3916-4fb4-bfc7-5a5cf5948050.png)
 
@@ -181,7 +181,9 @@ Open the “Free_Loading_Slideshow.pbo”
 
 ![image](https://user-images.githubusercontent.com/1233021/174254982-570c5e5f-8e3e-4de9-980b-d488e0004c5f.png)
 
-5. Save and close that file.
+5. You can edit the author to your name/alias. Leave the credits to Drox and R0Lu
+
+6. Save and close that file.
 
 ### ls_mask.paa
 
