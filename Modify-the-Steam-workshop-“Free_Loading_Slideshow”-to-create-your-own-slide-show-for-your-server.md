@@ -157,7 +157,7 @@ Open the “Free_Loading_Slideshow.pbo”
 
 ![image](https://user-images.githubusercontent.com/1233021/174248421-98b6e7d1-3d9f-40ac-a21d-33dd2bec7386.png)
 
-8. Save and close that file.
+9. Save and close that file.
 
 ![image](https://user-images.githubusercontent.com/1233021/174248467-46cc9cb5-76e7-4724-98fd-6401f3c2ccb7.png)
 
