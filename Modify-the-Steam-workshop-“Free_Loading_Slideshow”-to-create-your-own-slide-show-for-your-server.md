@@ -17,7 +17,7 @@ Within the folder “My_loading_screenshow”, create the following structure:
 
 ![image](https://user-images.githubusercontent.com/1233021/174355110-df4886dc-a8b3-450c-a40b-6c97b994e9a1.png)
 
-Create another folder, which will become the folder to be published (in my example: @DC_LSSS – DoveCote Loding Screen Slide Show):
+Create another folder, which will become the folder to be published (in my example: @DC_LSSS – DoveCote Loading Screen Slide Show):
 
 ![image](https://user-images.githubusercontent.com/1233021/174242642-6402f8fb-62b8-4d76-a92a-8034390dd574.png)
 
