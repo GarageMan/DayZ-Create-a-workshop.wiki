@@ -45,7 +45,7 @@ To a) convert the PNG files into EPP files, and b) to create and publish your ow
 
 ![image](https://user-images.githubusercontent.com/1233021/174242998-d63b860d-8dc9-4be4-8d0e-733047db9d9b.png)
 
-3. The first tool we need is the Workbench. As you can see in the window displayed, the Workbench is not installed. As of some discussions this is because of a version conflict. So, you must do the following (only once):
+3. The first tool we need is the Workbench. As you can see in the screenshot above, the Workbench is not installed. As of some discussions on Steam the cause is of a version conflict. So, you must do the following (only once):
 
 3.1 Put a copy of the entire DayZ Tools-folder inside your main DayZ-folder. 
 
