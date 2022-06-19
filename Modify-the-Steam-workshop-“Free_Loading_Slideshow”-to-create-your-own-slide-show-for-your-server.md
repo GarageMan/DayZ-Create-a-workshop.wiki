@@ -22,7 +22,7 @@ Create another folder, which will become the folder to be published (in my examp
 ![image](https://user-images.githubusercontent.com/1233021/174242642-6402f8fb-62b8-4d76-a92a-8034390dd574.png)
 
 ### Create your images
-Use a graphic tool (like [Paint.NET](https://www.getpaint.net/index.html)) to create a set of images (you will find free images on web) sized 2560x1440 (1440p)!
+Use a graphic tool (like [Paint.NET](https://www.getpaint.net/index.html)) to create a set of images (you will find free images on the web) sized 2560x1440 (1440p)!
 
 ![image](https://user-images.githubusercontent.com/1233021/174242783-a60de067-e438-4a20-93b0-05444f7fe829.png)
 
